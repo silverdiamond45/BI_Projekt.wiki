@@ -1,1 +1,3 @@
-Welcome to the BI_Projekt wiki!
+Projekt zaliczeniowy z przedmiotu Projektowanie profesjonalnego systemu BI
+
+Autor: Anna Bracha
